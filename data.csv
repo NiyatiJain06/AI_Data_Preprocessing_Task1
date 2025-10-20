@@ -1,0 +1,5 @@
+﻿age,salary,city,target
+25,50000,Delhi,1
+30,60000,Mumbai,0
+28,NaN,Delhi,1
+35,75000,Chennai,0
